@@ -241,15 +241,30 @@ void aes_giai_ma_khoi(
 
     add_round_key(ket_qua, keys[10]);
 
-    for (int vong = 9; vong >= 0; vong--) {
-        inv_shift_rows(ket_qua);
-        inv_sub_bytes(ket_qua);
-        add_round_key(ket_qua, keys[vong]);
+printf("Sau AddRoundKey khoa 10:\n");
+in_state(ket_qua);
 
-        if (vong > 0) {
-            inv_mix_columns(ket_qua);
-        }
+for (int vong = 9; vong >= 0; vong--) {
+    printf("Giai ma, dung khoa vong %d:\n", vong);
+
+    inv_shift_rows(ket_qua);
+    printf("Sau InvShiftRows:\n");
+    in_state(ket_qua);
+
+    inv_sub_bytes(ket_qua);
+    printf("Sau InvSubBytes:\n");
+    in_state(ket_qua);
+
+    add_round_key(ket_qua, keys[vong]);
+    printf("Sau AddRoundKey:\n");
+    in_state(ket_qua);
+
+    if (vong > 0) {
+        inv_mix_columns(ket_qua);
+        printf("Sau InvMixColumns:\n");
+        in_state(ket_qua);
     }
+}
 }
 #ifndef AES_THU_VIEN
 int main(void){
