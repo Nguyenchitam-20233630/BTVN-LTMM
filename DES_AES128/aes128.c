@@ -134,6 +134,32 @@ void in_state(const uint8_t state[16])
         printf("\n");
     }
 }
+void aes_ma_hoa_khoi(
+    const uint8_t p[16],
+    const uint8_t k[16],
+    uint8_t ket_qua[16])
+{
+    uint8_t keys[11][16];
+
+    sinh_khoa(k, keys);
+
+    for (int i = 0; i < 16; i++) {
+        ket_qua[i] = p[i];
+    }
+
+    add_round_key(ket_qua, keys[0]);
+
+    for (int vong = 1; vong <= 10; vong++) {
+        sub_bytes(ket_qua);
+        shift_rows(ket_qua);
+
+        if (vong < 10) {
+            mix_columns(ket_qua);
+        }
+
+        add_round_key(ket_qua, keys[vong]);
+    }
+}
 int main(void){
     uint8_t p[16] = {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x11, 0x11};
     uint8_t k[16] = {0};
@@ -202,6 +228,16 @@ int main(void){
         printf("%02X", state[i]);
     }
     printf("\n");
+uint8_t ket_qua_thu[16];
 
+aes_ma_hoa_khoi(p, k, ket_qua_thu);
+
+printf("Kiem tra ham ma hoa khoi: ");
+
+for (int i = 0; i < 16; i++) {
+    printf("%02X", (unsigned int)ket_qua_thu[i]);
+}
+
+printf("\n");
     return 0;
 }
