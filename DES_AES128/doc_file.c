@@ -1,4 +1,10 @@
 #include <stdio.h>
+#include <stdint.h>
+
+void aes_ma_hoa_khoi(
+    const uint8_t p[16],
+    const uint8_t k[16],
+    uint8_t ket_qua[16]);
 
 int main(void)
 {
@@ -13,6 +19,15 @@ int main(void)
 int ch;
 int n;
 int so_khoi = 1;
+uint8_t key[16] = {0};
+
+uint8_t truoc[16] = {
+    0, 1, 2, 3, 4, 5, 6, 7,
+    8, 9, 10, 11, 12, 13, 14, 15
+};
+
+uint8_t x[16];
+uint8_t ban_ma[16];
 
 while (1) {
     n = 0;
@@ -51,6 +66,23 @@ while (1) {
     }
 
     printf("\n");
+    for (int i = 0; i < 16; i++) {
+    x[i] = khoi[i] ^ truoc[i];
+}
+
+aes_ma_hoa_khoi(x, key, ban_ma);
+
+printf("Ban ma CBC: ");
+
+for (int i = 0; i < 16; i++) {
+    printf("%02X ", (unsigned int)ban_ma[i]);
+}
+
+printf("\n");
+
+for (int i = 0; i < 16; i++) {
+    truoc[i] = ban_ma[i];
+}
     so_khoi++;
 
     if (padding > 0) {

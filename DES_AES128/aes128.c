@@ -160,6 +160,7 @@ void aes_ma_hoa_khoi(
         add_round_key(ket_qua, keys[vong]);
     }
 }
+#ifndef AES_THU_VIEN
 int main(void){
     uint8_t p[16] = {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x11, 0x11};
     uint8_t k[16] = {0};
@@ -237,7 +238,7 @@ printf("Kiem tra ham ma hoa khoi: ");
 for (int i = 0; i < 16; i++) {
     printf("%02X", (unsigned int)ket_qua_thu[i]);
 }
-
 printf("\n");
     return 0;
 }
+#endif
