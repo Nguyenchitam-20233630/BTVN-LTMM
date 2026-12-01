@@ -9,6 +9,13 @@ void aes_ma_hoa_khoi(
 int main(void)
 {
     FILE *f = fopen("input.txt", "rb");
+    FILE *g = fopen("banma_cbc.bin", "wb");
+
+if (g == NULL) {
+    printf("Khong tao duoc file ban ma\n");
+    fclose(f);
+    return 1;
+}
 
     if (f == NULL) {
         printf("Khong mo duoc input.txt\n");
@@ -46,6 +53,7 @@ while (1) {
     if (ferror(f)) {
         printf("Loi doc file\n");
         fclose(f);
+        fclose(g);
         return 1;
     }
 
@@ -71,6 +79,14 @@ while (1) {
 }
 
 aes_ma_hoa_khoi(x, key, ban_ma);
+for (int i = 0; i < 16; i++) {
+    if (fputc(ban_ma[i], g) == EOF) {
+        printf("Loi ghi ban ma\n");
+        fclose(f);
+        fclose(g);
+        return 1;
+    }
+}
 
 printf("Ban ma CBC: ");
 
@@ -91,5 +107,11 @@ for (int i = 0; i < 16; i++) {
 }
 
     fclose(f);
+    if (fclose(g) == EOF) {
+    printf("Loi dong file ban ma\n");
+    return 1;
+}
+
+printf("Da luu banma_cbc.bin\n");
     return 0;
 }
