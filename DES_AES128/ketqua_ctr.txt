@@ -1,5 +1,845 @@
-﻿Khoi 1, 16 byte: 34 AD 7A A0 D9 B8 CC 3F F7 FE 66 32 77 8B 82 B0 
+﻿Sau AddRoundKey ban dau:
+00 04 08 0C 
+01 05 09 0D 
+02 06 0A 0E 
+03 07 0B 0F 
+Vong 1:
+Sau SubBytes:
+63 F2 30 FE 
+7C 6B 01 D7 
+77 6F 67 AB 
+7B C5 2B 76 
+Sau ShiftRows:
+63 F2 30 FE 
+6B 01 D7 7C 
+67 AB 77 6F 
+76 7B C5 2B 
+Sau MixColumns:
+6A 2C B0 27 
+6A 6D D9 9C 
+5C 33 5D 21 
+45 51 61 5C 
+Sau AddRoundKey:
+08 4E D2 45 
+09 0E BA FF 
+3F 50 3E 42 
+26 32 02 3F 
+Vong 2:
+Sau SubBytes:
+30 2F B5 6E 
+01 AB F4 16 
+75 53 B2 2C 
+F7 23 77 75 
+Sau ShiftRows:
+30 2F B5 6E 
+AB F4 16 01 
+B2 2C 75 53 
+75 F7 23 77 
+Sau MixColumns:
+41 82 1D FB 
+C5 5F 25 EE 
+7B 81 2C 50 
+A3 5C E1 0E 
+Sau AddRoundKey:
+DA 7B 86 02 
+5D A4 BD 15 
+E3 7A B4 AB 
+6A F6 28 A4 
+Vong 3:
+Sau SubBytes:
+57 21 44 77 
+4C 49 7A 59 
+11 DA 8D 62 
+02 42 34 49 
+Sau ShiftRows:
+57 21 44 77 
+49 7A 59 4C 
+8D 62 11 DA 
+49 02 42 34 
+Sau MixColumns:
+B1 AC 30 D4 
+00 71 87 AE 
+C4 99 F9 C8 
+AF 7F 00 67 
+Sau AddRoundKey:
+21 C5 C2 DF 
+97 1D 73 A1 
+F0 56 AE 64 
+FF 85 33 FE 
+Vong 4:
+Sau SubBytes:
+FD A6 25 9E 
+88 A4 8F 32 
+8C B1 E4 43 
+16 97 C3 BB 
+Sau ShiftRows:
+FD A6 25 9E 
+A4 8F 32 88 
+E4 43 8C B1 
+BB 16 97 C3 
+Sau MixColumns:
+49 88 07 D6 
+22 70 59 9E 
+5C 95 B6 31 
+31 11 E4 1D 
+Sau AddRoundKey:
+A7 0F 72 A8 
+24 1A C7 0F 
+86 80 F4 DF 
+4A 90 56 36 
+Vong 5:
+Sau SubBytes:
+5C 76 40 C2 
+36 A2 C6 76 
+44 CD BF 9E 
+D6 60 B1 05 
+Sau ShiftRows:
+5C 76 40 C2 
+A2 C6 76 36 
+BF 9E 44 CD 
+05 D6 60 B1 
+Sau MixColumns:
+FF F5 3E B9 
+DC 8E 00 53 
+94 F6 1E BD 
+F3 75 32 DF 
+Sau AddRoundKey:
+80 0D B3 4A 
+F2 CA DA 18 
+BF C8 62 2F 
+7B 7C 89 4F 
+Vong 6:
+Sau SubBytes:
+CD D7 6D D6 
+89 74 57 AD 
+08 E8 AA 15 
+21 10 A7 84 
+Sau ShiftRows:
+CD D7 6D D6 
+74 57 AD 89 
+AA 15 08 E8 
+84 21 10 A7 
+Sau MixColumns:
+33 78 2E 78 
+44 67 24 5B 
+61 C9 E0 66 
+81 62 32 55 
+Sau AddRoundKey:
+DF 6C B7 12 
+25 42 DB EF 
+2A BC E9 FD 
+04 EE 05 F2 
+Vong 7:
+Sau SubBytes:
+9E 50 A9 C9 
+3F 2C B9 DF 
+E5 65 1E 54 
+F2 28 6B 89 
+Sau ShiftRows:
+9E 50 A9 C9 
+2C B9 DF 3F 
+1E 54 E5 65 
+89 F2 28 6B 
+Sau MixColumns:
+C4 D6 FE C6 
+6D 37 10 73 
+0E 4C DF 81 
+82 E2 8A CC 
+Sau AddRoundKey:
+E5 E3 52 00 
+18 67 BF 68 
+19 2E B4 71 
+05 E9 B6 57 
+Vong 8:
+Sau SubBytes:
+D9 11 00 63 
+AD 85 08 45 
+D4 31 8D A3 
+6B 1E 4E 5B 
+Sau ShiftRows:
+D9 11 00 63 
+85 08 45 AD 
+8D A3 D4 31 
+5B 6B 1E 4E 
+Sau MixColumns:
+EB F2 05 55 
+1F 94 F3 3F 
+B0 F9 D4 7E 
+CE 4E AD A5 
+Sau AddRoundKey:
+E5 C9 92 04 
+E6 3D F5 22 
+B3 98 DE 84 
+FD 76 A9 3A 
+Vong 9:
+Sau SubBytes:
+D9 DD 4F F2 
+8E 27 E6 93 
+6D 46 1D 5F 
+54 38 D3 80 
+Sau ShiftRows:
+D9 DD 4F F2 
+27 E6 93 8E 
+1D 5F 6D 46 
+80 54 38 D3 
+Sau MixColumns:
+5D 9B 65 E3 
+30 BF FD EC 
+5F 79 4E 9E 
+51 6D 5F 78 
+Sau AddRoundKey:
+EC 11 78 AF 
+E4 C2 86 8A 
+87 C0 FD D7 
+B3 B7 81 39 
+Vong 10:
+Sau SubBytes:
+CE 82 BC 79 
+69 25 44 7E 
+17 BA 54 0E 
+6D A9 0C 12 
+Sau ShiftRows:
+CE 82 BC 79 
+25 44 7E 69 
+54 0E 17 BA 
+12 6D A9 0C 
+Sau AddRoundKey:
+7A BC 9F 16 
+CA D6 97 E6 
+0F EC 46 A2 
+D9 7C 66 82 
+Khoi 1, 16 byte: 34 AD 7A A0 D9 B8 CC 3F F7 FE 66 32 77 8B 82 B0 
+Sau AddRoundKey ban dau:
+00 04 08 0C 
+01 05 09 0D 
+02 06 0A 0E 
+03 07 0B 10 
+Vong 1:
+Sau SubBytes:
+63 F2 30 FE 
+7C 6B 01 D7 
+77 6F 67 AB 
+7B C5 2B CA 
+Sau ShiftRows:
+63 F2 30 FE 
+6B 01 D7 7C 
+67 AB 77 6F 
+CA 7B C5 2B 
+Sau MixColumns:
+D6 2C B0 27 
+D6 6D D9 9C 
+83 33 5D 21 
+26 51 61 5C 
+Sau AddRoundKey:
+B4 4E D2 45 
+B5 0E BA FF 
+E0 50 3E 42 
+45 32 02 3F 
+Vong 2:
+Sau SubBytes:
+8D 2F B5 6E 
+D5 AB F4 16 
+E1 53 B2 2C 
+6E 23 77 75 
+Sau ShiftRows:
+8D 2F B5 6E 
+AB F4 16 D5 
+B2 2C E1 53 
+75 6E 23 77 
+Sau MixColumns:
+20 1B 89 9C 
+78 C6 82 5D 
+C6 31 1F 84 
+7F 75 75 DA 
+Sau AddRoundKey:
+BB E2 12 65 
+E0 3D 1A A6 
+5E CA 87 7F 
+B6 DF BC 70 
+Vong 3:
+Sau SubBytes:
+EA 98 C9 4D 
+E1 27 A2 24 
+58 74 17 D2 
+4E 9E 65 51 
+Sau ShiftRows:
+EA 98 C9 4D 
+27 A2 24 E1 
+17 D2 58 74 
+51 4E 9E 65 
+Sau MixColumns:
+E0 4A 23 B3 
+CC E4 F7 6D 
+10 57 E4 EB 
+B7 5F 1B 88 
+Sau AddRoundKey:
+70 23 D1 B8 
+5B 88 03 62 
+24 98 B3 47 
+E7 A5 28 11 
+Vong 4:
+Sau SubBytes:
+51 26 3E 6C 
+39 C4 7B AA 
+36 46 6D A0 
+94 06 34 82 
+Sau ShiftRows:
+51 26 3E 6C 
+C4 7B AA 39 
+6D A0 36 46 
+82 94 06 34 
+Sau MixColumns:
+1A F5 A9 E1 
+F7 BF 2D E0 
+D2 A1 F2 85 
+45 82 D2 A3 
+Sau AddRoundKey:
+F4 72 DC 9F 
+F1 D5 B3 71 
+08 B4 B0 6B 
+3E 03 60 88 
+Vong 5:
+Sau SubBytes:
+BF 40 86 DB 
+A1 03 6D A3 
+30 8D E7 7F 
+B2 7B D0 C4 
+Sau ShiftRows:
+BF 40 86 DB 
+03 6D A3 A1 
+E7 7F 30 8D 
+C4 B2 7B D0 
+Sau MixColumns:
+43 FA A2 08 
+4F A9 F0 DE 
+3E 1E C8 10 
+AD AD F4 E1 
+Sau AddRoundKey:
+3C 02 2F FB 
+61 ED 2A 95 
+15 20 B4 82 
+25 A4 4F 71 
+Vong 6:
+Sau SubBytes:
+EB 77 15 0F 
+EF 55 E5 2A 
+59 B7 8D 13 
+3F 49 84 A3 
+Sau ShiftRows:
+EB 77 15 0F 
+55 E5 2A EF 
+8D 13 59 B7 
+A3 3F 49 84 
+Sau MixColumns:
+1C F6 44 07 
+6E AC E3 8C 
+41 F5 56 02 
+A3 11 DE 5A 
+Sau AddRoundKey:
+F0 E2 DD 6D 
+0F 89 1C 38 
+0A 80 5F 99 
+26 9D E9 FD 
+Vong 7:
+Sau SubBytes:
+8C 98 C1 3C 
+76 A7 9C 07 
+67 CD CF EE 
+F7 5E 1E 54 
+Sau ShiftRows:
+8C 98 C1 3C 
+A7 9C 07 76 
+CF EE 67 CD 
+54 F7 5E 1E 
+Sau MixColumns:
+6A 8D A9 31 
+C7 65 38 82 
+52 C1 EA E9 
+4F 34 84 C3 
+Sau AddRoundKey:
+4B B8 05 F7 
+B2 35 97 99 
+45 A3 81 19 
+C8 3F B8 58 
+Vong 8:
+Sau SubBytes:
+B3 6C 6B 68 
+37 96 88 EE 
+6E 0A 0C D4 
+E8 75 6C 6A 
+Sau ShiftRows:
+B3 6C 6B 68 
+96 88 EE 37 
+0C D4 6E 0A 
+6A E8 75 6C 
+Sau MixColumns:
+BA 67 E4 EF 
+FA E8 6B 74 
+83 74 C6 FF 
+80 23 D7 5D 
+Sau AddRoundKey:
+B4 5C 73 BE 
+03 41 6D 69 
+80 15 CC 05 
+B3 1B D3 C2 
+Vong 9:
+Sau SubBytes:
+8D 4A 8F AE 
+7B 83 3C F9 
+CD 59 4B 6B 
+6D AF 66 25 
+Sau ShiftRows:
+8D 4A 8F AE 
+83 3C F9 7B 
+4B 6B CD 59 
+25 6D AF 66 
+Sau MixColumns:
+F1 D6 77 F5 
+68 E2 85 D5 
+F7 17 1D CD 
+0E 53 FB 07 
+Sau AddRoundKey:
+40 5C 6A B9 
+BC 9F FE B3 
+2F AE AE 84 
+EC 89 25 46 
+Vong 10:
+Sau SubBytes:
+09 4A 02 56 
+65 DB BB 6D 
+15 E4 E4 5F 
+CE A7 3F 5A 
+Sau ShiftRows:
+09 4A 02 56 
+DB BB 6D 65 
+E4 5F 15 E4 
+5A CE A7 3F 
+Sau AddRoundKey:
+BD 74 21 39 
+34 29 84 EA 
+BF BD 44 FC 
+91 DF 68 B1 
 Khoi 2, 16 byte: 8D 06 8C A2 42 1A 8D D2 2B C6 25 01 19 9E 9D C1 
+Sau AddRoundKey ban dau:
+00 04 08 0C 
+01 05 09 0D 
+02 06 0A 0E 
+03 07 0B 11 
+Vong 1:
+Sau SubBytes:
+63 F2 30 FE 
+7C 6B 01 D7 
+77 6F 67 AB 
+7B C5 2B 82 
+Sau ShiftRows:
+63 F2 30 FE 
+6B 01 D7 7C 
+67 AB 77 6F 
+82 7B C5 2B 
+Sau MixColumns:
+9E 2C B0 27 
+9E 6D D9 9C 
+5B 33 5D 21 
+B6 51 61 5C 
+Sau AddRoundKey:
+FC 4E D2 45 
+FD 0E BA FF 
+38 50 3E 42 
+D5 32 02 3F 
+Vong 2:
+Sau SubBytes:
+B0 2F B5 6E 
+54 AB F4 16 
+07 53 B2 2C 
+03 23 77 75 
+Sau ShiftRows:
+B0 2F B5 6E 
+AB F4 16 54 
+B2 2C 07 53 
+75 03 23 77 
+Sau MixColumns:
+5A 76 6F 04 
+45 AB B3 44 
+FB 86 C8 05 
+38 AF 93 5B 
+Sau AddRoundKey:
+C1 8F F4 FD 
+DD 50 2B BF 
+63 7D 50 FE 
+F1 05 5A F1 
+Vong 3:
+Sau SubBytes:
+78 73 BF 54 
+C1 53 F1 08 
+FB FF 53 BB 
+A1 6B BE A1 
+Sau ShiftRows:
+78 73 BF 54 
+53 F1 08 C1 
+53 BB FB FF 
+A1 A1 6B BE 
+Sau MixColumns:
+F7 F4 ED B1 
+8A FD D2 69 
+75 17 E7 A9 
+D1 86 FF A5 
+Sau AddRoundKey:
+67 9D 1F BA 
+1D 91 26 66 
+41 D8 B0 05 
+81 7C CC 3C 
+Vong 4:
+Sau SubBytes:
+85 5E C0 F4 
+A4 81 F7 33 
+83 61 E7 6B 
+0C 10 4B EB 
+Sau ShiftRows:
+85 5E C0 F4 
+81 F7 33 A4 
+E7 6B 83 61 
+EB 0C 10 4B 
+Sau MixColumns:
+85 D9 5D 2E 
+45 1A 28 4F 
+F7 6B DE 4F 
+3F 66 CB 54 
+Sau AddRoundKey:
+6B 5E 28 50 
+43 70 B6 DE 
+2D 7E 9C A1 
+44 E7 79 7F 
+Vong 5:
+Sau SubBytes:
+7F 58 34 53 
+1A 51 4E 1D 
+D8 F3 DE 32 
+1B 94 B6 D2 
+Sau ShiftRows:
+7F 58 34 53 
+51 4E 1D 1A 
+DE 32 D8 F3 
+D2 1B 94 B6 
+Sau MixColumns:
+01 4B 03 CD 
+76 89 E9 DF 
+E4 5F 25 75 
+B1 A2 AA 6B 
+Sau AddRoundKey:
+7E B3 8E 3E 
+58 CD 33 94 
+CF 61 59 E7 
+39 AB 11 FB 
+Vong 6:
+Sau SubBytes:
+F3 6D 19 B2 
+6A BD C3 22 
+8A EF CB 94 
+12 62 82 0F 
+Sau ShiftRows:
+F3 6D 19 B2 
+BD C3 22 6A 
+CB 94 8A EF 
+0F 12 62 82 
+Sau MixColumns:
+E5 02 BC AC 
+DB 45 BA CE 
+D2 AB 92 80 
+66 C4 47 57 
+Sau AddRoundKey:
+09 16 25 C6 
+BA 60 45 7A 
+99 DE 9B 1B 
+E3 48 70 F0 
+Vong 7:
+Sau SubBytes:
+01 47 3F B4 
+F4 D0 6E DA 
+EE 1D 14 AF 
+11 52 51 8C 
+Sau ShiftRows:
+01 47 3F B4 
+D0 6E DA F4 
+14 AF EE 1D 
+8C 11 52 51 
+Sau MixColumns:
+F1 82 B7 38 
+0A 60 EB 31 
+76 5F D4 89 
+C4 2A D1 8C 
+Sau AddRoundKey:
+D0 B7 1B FE 
+7F 30 44 2A 
+61 3D BF 79 
+43 21 ED 17 
+Vong 8:
+Sau SubBytes:
+70 A9 AF BB 
+D2 04 1B E5 
+EF 27 08 B6 
+1A FD 55 F0 
+Sau ShiftRows:
+70 A9 AF BB 
+04 1B E5 D2 
+08 B6 EF 27 
+F0 1A FD 55 
+Sau MixColumns:
+14 C8 63 72 
+90 44 A9 38 
+6F EB 93 D8 
+67 79 01 89 
+Sau AddRoundKey:
+1A F3 F4 23 
+69 ED AF 25 
+6C 8A 99 22 
+54 41 05 16 
+Vong 9:
+Sau SubBytes:
+A2 0D BF 26 
+F9 55 79 3F 
+50 7E EE 93 
+20 83 6B 47 
+Sau ShiftRows:
+A2 0D BF 26 
+55 79 3F F9 
+EE 93 50 7E 
+47 20 83 6B 
+Sau MixColumns:
+09 22 F7 49 
+66 71 B2 26 
+F9 29 BE 9E 
+C8 BD A8 3B 
+Sau AddRoundKey:
+B8 A8 EA 05 
+B2 0C C9 40 
+21 90 0D D7 
+2A 67 76 7A 
+Vong 10:
+Sau SubBytes:
+6C C2 87 6B 
+37 FE DD 09 
+FD 60 D7 0E 
+E5 85 38 DA 
+Sau ShiftRows:
+6C C2 87 6B 
+FE DD 09 37 
+D7 0E FD 60 
+DA E5 85 38 
+Sau AddRoundKey:
+D8 FC A4 04 
+11 4F E0 B8 
+8C EC AC 78 
+11 F4 4A B6 
 Khoi 3, 16 byte: F8 55 C9 42 DC 39 8D D4 E5 A5 FF 6A 47 FA 3B 96 
+Sau AddRoundKey ban dau:
+00 04 08 0C 
+01 05 09 0D 
+02 06 0A 0E 
+03 07 0B 12 
+Vong 1:
+Sau SubBytes:
+63 F2 30 FE 
+7C 6B 01 D7 
+77 6F 67 AB 
+7B C5 2B C9 
+Sau ShiftRows:
+63 F2 30 FE 
+6B 01 D7 7C 
+67 AB 77 6F 
+C9 7B C5 2B 
+Sau MixColumns:
+D5 2C B0 27 
+D5 6D D9 9C 
+86 33 5D 21 
+20 51 61 5C 
+Sau AddRoundKey:
+B7 4E D2 45 
+B6 0E BA FF 
+E5 50 3E 42 
+43 32 02 3F 
+Vong 2:
+Sau SubBytes:
+A9 2F B5 6E 
+4E AB F4 16 
+D9 53 B2 2C 
+1A 23 77 75 
+Sau ShiftRows:
+A9 2F B5 6E 
+AB F4 16 4E 
+B2 2C D9 53 
+75 1A 23 77 
+Sau MixColumns:
+68 6F B1 2A 
+5C B2 CA 70 
+E2 AD 6F 1F 
+13 9D 4D 41 
+Sau AddRoundKey:
+F3 96 2A D3 
+C4 49 52 8B 
+7A 56 F7 E4 
+DA 37 84 EB 
+Vong 3:
+Sau SubBytes:
+0D 90 E5 66 
+1C 3B 00 3D 
+DA B1 68 69 
+57 9A 5F E9 
+Sau ShiftRows:
+0D 90 E5 66 
+3B 00 3D 1C 
+68 69 DA B1 
+E9 57 9A 5F 
+Sau MixColumns:
+D6 05 D6 06 
+2A 7C 70 C9 
+C6 BB C2 E2 
+8D 6C FC B9 
+Sau AddRoundKey:
+46 6C 24 0D 
+BD 10 84 C6 
+F2 74 95 4E 
+DD 96 CF 20 
+Vong 4:
+Sau SubBytes:
+5A 50 36 D7 
+7A CA 5F B4 
+89 92 2A 2F 
+C1 90 8A B7 
+Sau ShiftRows:
+5A 50 36 D7 
+CA 5F B4 7A 
+2A 2F 89 92 
+B7 C1 90 8A 
+Sau MixColumns:
+6C AF B2 23 
+1C 5E 55 04 
+06 09 20 17 
+7B 19 5C 85 
+Sau AddRoundKey:
+82 28 C7 5D 
+1A 34 CB 95 
+DC 1C 62 F9 
+00 98 EE AE 
+Vong 5:
+Sau SubBytes:
+13 34 C6 4C 
+A2 18 1F 2A 
+86 9C AA 99 
+63 46 28 E4 
+Sau ShiftRows:
+13 34 C6 4C 
+18 1F 2A A2 
+AA 99 86 9C 
+E4 63 46 28 
+Sau MixColumns:
+40 B3 29 D1 
+22 D9 45 84 
+73 A7 31 B5 
+54 1C 71 BA 
+Sau AddRoundKey:
+3F 4B A4 22 
+0C 9D 9F CF 
+58 99 4D 27 
+DC 15 CA 2A 
+Vong 6:
+Sau SubBytes:
+75 B3 49 93 
+FE 5E DB 8A 
+6A EE E3 CC 
+86 59 74 E5 
+Sau ShiftRows:
+75 B3 49 93 
+5E DB 8A FE 
+E3 CC 6A EE 
+E5 86 59 74 
+Sau MixColumns:
+0E 41 24 BE 
+12 D7 A1 29 
+C2 7A FC 36 
+F3 CE 89 56 
+Sau AddRoundKey:
+E2 55 BD D4 
+73 F2 5E 9D 
+89 0F F5 AD 
+76 42 BE F1 
+Vong 7:
+Sau SubBytes:
+98 FC 7A 48 
+8F 89 58 5E 
+A7 76 E6 95 
+38 2C AE A1 
+Sau ShiftRows:
+98 FC 7A 48 
+89 58 5E 8F 
+E6 95 A7 76 
+A1 38 2C AE 
+Sau MixColumns:
+EC A6 9D C2 
+01 D0 18 79 
+3E DD 05 C2 
+85 A2 2F 66 
+Sau AddRoundKey:
+CD 93 31 04 
+74 80 B7 62 
+29 BF 6E 32 
+02 A9 13 FD 
+Vong 8:
+Sau SubBytes:
+BD DC C7 F2 
+92 CD A9 AA 
+A5 08 9F 23 
+77 D3 7D 54 
+Sau ShiftRows:
+BD DC C7 F2 
+CD A9 AA 92 
+9F 23 A5 08 
+54 77 D3 7D 
+Sau MixColumns:
+E6 17 06 27 
+D2 87 AF A8 
+A9 AA 52 F7 
+26 1B E0 6D 
+Sau AddRoundKey:
+E8 2C 91 76 
+2B 2E A9 B5 
+AA CB 58 0D 
+15 23 E4 F2 
+Vong 9:
+Sau SubBytes:
+9B 71 81 38 
+F1 31 D3 D5 
+AC 1F 6A D7 
+59 26 69 89 
+Sau ShiftRows:
+9B 71 81 38 
+31 D3 D5 F1 
+6A D7 AC 1F 
+89 59 26 69 
+Sau MixColumns:
+9D 02 F7 0E 
+CE F7 F9 89 
+FE FC 7D 4C 
+E4 25 AD 74 
+Sau AddRoundKey:
+2C 88 EA 42 
+1A 8A 82 EF 
+26 45 CE 05 
+06 FF 73 35 
+Vong 10:
+Sau SubBytes:
+71 C4 87 2C 
+A2 7E 13 DF 
+F7 6E 8B 6B 
+6F 16 8F 96 
+Sau ShiftRows:
+71 C4 87 2C 
+7E 13 DF A2 
+8B 6B F7 6E 
+96 6F 16 8F 
+Sau AddRoundKey:
+C5 FA A4 43 
+91 81 36 2D 
+D0 89 A6 76 
+5D 7E D9 01 
 Khoi 4, 3 byte: 86 C5 82 
 Da luu banma_ctr.bin
