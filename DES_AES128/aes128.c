@@ -149,16 +149,30 @@ void aes_ma_hoa_khoi(
 
     add_round_key(ket_qua, keys[0]);
 
-    for (int vong = 1; vong <= 10; vong++) {
-        sub_bytes(ket_qua);
-        shift_rows(ket_qua);
+printf("Sau AddRoundKey ban dau:\n");
+in_state(ket_qua);
 
-        if (vong < 10) {
-            mix_columns(ket_qua);
-        }
+for (int vong = 1; vong <= 10; vong++) {
+    printf("Vong %d:\n", vong);
 
-        add_round_key(ket_qua, keys[vong]);
+    sub_bytes(ket_qua);
+    printf("Sau SubBytes:\n");
+    in_state(ket_qua);
+
+    shift_rows(ket_qua);
+    printf("Sau ShiftRows:\n");
+    in_state(ket_qua);
+
+    if (vong < 10) {
+        mix_columns(ket_qua);
+        printf("Sau MixColumns:\n");
+        in_state(ket_qua);
     }
+
+    add_round_key(ket_qua, keys[vong]);
+    printf("Sau AddRoundKey:\n");
+    in_state(ket_qua);
+}
 }
 void inv_sub_bytes(uint8_t state[16])
 {
