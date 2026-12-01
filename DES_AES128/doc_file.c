@@ -28,18 +28,34 @@ while (1) {
         n++;
     }
 
-    if (n == 0) {
-        break;
+    if (ferror(f)) {
+        printf("Loi doc file\n");
+        fclose(f);
+        return 1;
     }
 
-    printf("Khoi %d co %d byte: ", so_khoi, n);
+    int padding = 0;
 
-    for (int i = 0; i < n; i++) {
+    if (n < 16) {
+        padding = 16 - n;
+
+        for (int i = n; i < 16; i++) {
+            khoi[i] = (unsigned char)padding;
+        }
+    }
+
+    printf("Khoi %d, padding %d byte: ", so_khoi, padding);
+
+    for (int i = 0; i < 16; i++) {
         printf("%02X ", (unsigned int)khoi[i]);
     }
 
     printf("\n");
     so_khoi++;
+
+    if (padding > 0) {
+        break;
+    }
 }
 
     fclose(f);
