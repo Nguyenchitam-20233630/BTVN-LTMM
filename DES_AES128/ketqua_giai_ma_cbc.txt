@@ -1,0 +1,5 @@
+﻿Khoi 1: ghi 16 byte
+Khoi 2: ghi 16 byte
+Khoi 3: ghi 16 byte
+Khoi 4: ghi 3 byte
+Da luu giaima_cbc.txt
