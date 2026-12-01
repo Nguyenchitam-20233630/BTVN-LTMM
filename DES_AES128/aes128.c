@@ -160,6 +160,18 @@ void aes_ma_hoa_khoi(
         add_round_key(ket_qua, keys[vong]);
     }
 }
+void inv_sub_bytes(uint8_t state[16])
+{
+    uint8_t bang_nguoc[256];
+
+    for (int i = 0; i < 256; i++) {
+        bang_nguoc[sbox[i]] = (uint8_t)i;
+    }
+
+    for (int i = 0; i < 16; i++) {
+        state[i] = bang_nguoc[state[i]];
+    }
+}
 #ifndef AES_THU_VIEN
 int main(void){
     uint8_t p[16] = {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x11, 0x11};
@@ -238,6 +250,18 @@ printf("Kiem tra ham ma hoa khoi: ");
 for (int i = 0; i < 16; i++) {
     printf("%02X", (unsigned int)ket_qua_thu[i]);
 }
+printf("\n");
+uint8_t thu[16] = {0};
+
+sub_bytes(thu);
+inv_sub_bytes(thu);
+
+printf("Thu SubBytes roi InvSubBytes: ");
+
+for (int i = 0; i < 16; i++) {
+    printf("%02X", (unsigned int)thu[i]);
+}
+
 printf("\n");
     return 0;
 }
