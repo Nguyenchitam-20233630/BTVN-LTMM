@@ -6,7 +6,7 @@ void aes_ma_hoa_khoi(
     const uint8_t k[16],
     uint8_t ket_qua[16]);
 
-int main(void)
+int giai_ma_ctr(void)
 {
     FILE *f = 	fopen("banma_ctr.bin", "rb");
 
@@ -70,14 +70,14 @@ int main(void)
         printf("Khoi %d, %d byte: ", so_khoi, n);
 
         for (int i = 0; i < n; i++) {
-            uint8_t ban_ma = khoi[i] ^ dong_khoa[i];
+            uint8_t ban_ro = khoi[i] ^ dong_khoa[i];
 
-            printf("%02X ", (unsigned int)ban_ma);
+                printf("%02X ", (unsigned int)ban_ro);
 
-            if (fputc(ban_ma, g) == EOF) {
-                loi = 1;
-                break;
-            }
+                if (fputc(ban_ro, g) == EOF) {
+                    loi = 1;
+                    break;
+}
         }
 
         printf("\n");
@@ -114,4 +114,9 @@ int main(void)
 
     printf(	"Da luu giaima_ctr.txt\n");
     return 0;
+}
+
+int main(void)
+{
+    return giai_ma_ctr();
 }

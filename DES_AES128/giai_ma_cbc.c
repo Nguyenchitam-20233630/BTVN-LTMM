@@ -6,7 +6,7 @@ void aes_giai_ma_khoi(
     const uint8_t k[16],
     uint8_t ket_qua[16]);
 
-int main(void)
+	int giai_ma_cbc(void)
 {
     FILE *f = fopen("banma_cbc.bin", "rb");
 
@@ -118,4 +118,9 @@ int main(void)
 
     printf("Da luu giaima_cbc.txt\n");
     return 0;
+}
+
+int main(void)
+{
+    return giai_ma_cbc();
 }

@@ -6,7 +6,7 @@ void aes_ma_hoa_khoi(
     const uint8_t k[16],
     uint8_t ket_qua[16]);
 
-int main(void)
+int ma_hoa_cbc(void)
 {
     FILE *f = fopen("input.txt", "rb");
     FILE *g = fopen("banma_cbc.bin", "wb");
@@ -114,4 +114,8 @@ for (int i = 0; i < 16; i++) {
 
 printf("Da luu banma_cbc.bin\n");
     return 0;
+}
+int main(void)
+{
+    return ma_hoa_cbc();
 }
