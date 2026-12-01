@@ -187,6 +187,31 @@ void inv_shift_rows(uint8_t state[16])
         }
     }
 }
+void inv_mix_columns(uint8_t state[16])
+{
+    for (int c = 0; c < 4; c++) {
+        uint8_t a0 = state[4 * c];
+        uint8_t a1 = state[4 * c + 1];
+        uint8_t a2 = state[4 * c + 2];
+        uint8_t a3 = state[4 * c + 3];
+
+        state[4 * c] =
+            nhan_gf2_8(a0, 14) ^ nhan_gf2_8(a1, 11) ^
+            nhan_gf2_8(a2, 13) ^ nhan_gf2_8(a3, 9);
+
+        state[4 * c + 1] =
+            nhan_gf2_8(a0, 9) ^ nhan_gf2_8(a1, 14) ^
+            nhan_gf2_8(a2, 11) ^ nhan_gf2_8(a3, 13);
+
+        state[4 * c + 2] =
+            nhan_gf2_8(a0, 13) ^ nhan_gf2_8(a1, 9) ^
+            nhan_gf2_8(a2, 14) ^ nhan_gf2_8(a3, 11);
+
+        state[4 * c + 3] =
+            nhan_gf2_8(a0, 11) ^ nhan_gf2_8(a1, 13) ^
+            nhan_gf2_8(a2, 9) ^ nhan_gf2_8(a3, 14);
+    }
+}
 #ifndef AES_THU_VIEN
 int main(void){
     uint8_t p[16] = {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x11, 0x11};
@@ -291,6 +316,22 @@ printf("Thu ShiftRows roi InvShiftRows: ");
 
 for (int i = 0; i < 16; i++) {
     printf("%02X ", (unsigned int)thu_dich[i]);
+}
+
+printf("\n");
+uint8_t thu_tron[16];
+
+for (int i = 0; i < 16; i++) {
+    thu_tron[i] = (uint8_t)i;
+}
+
+mix_columns(thu_tron);
+inv_mix_columns(thu_tron);
+
+printf("Thu MixColumns roi InvMixColumns: ");
+
+for (int i = 0; i < 16; i++) {
+    printf("%02X ", (unsigned int)thu_tron[i]);
 }
 
 printf("\n");
