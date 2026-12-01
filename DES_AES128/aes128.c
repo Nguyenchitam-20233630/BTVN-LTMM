@@ -212,6 +212,31 @@ void inv_mix_columns(uint8_t state[16])
             nhan_gf2_8(a2, 9) ^ nhan_gf2_8(a3, 14);
     }
 }
+void aes_giai_ma_khoi(
+    const uint8_t ban_ma[16],
+    const uint8_t k[16],
+    uint8_t ket_qua[16])
+{
+    uint8_t keys[11][16];
+
+    sinh_khoa(k, keys);
+
+    for (int i = 0; i < 16; i++) {
+        ket_qua[i] = ban_ma[i];
+    }
+
+    add_round_key(ket_qua, keys[10]);
+
+    for (int vong = 9; vong >= 0; vong--) {
+        inv_shift_rows(ket_qua);
+        inv_sub_bytes(ket_qua);
+        add_round_key(ket_qua, keys[vong]);
+
+        if (vong > 0) {
+            inv_mix_columns(ket_qua);
+        }
+    }
+}
 #ifndef AES_THU_VIEN
 int main(void){
     uint8_t p[16] = {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x11, 0x11};
@@ -332,6 +357,24 @@ printf("Thu MixColumns roi InvMixColumns: ");
 
 for (int i = 0; i < 16; i++) {
     printf("%02X ", (unsigned int)thu_tron[i]);
+}
+
+printf("\n");
+uint8_t ban_ma_mau[16] = {
+    0x44, 0x27, 0x58, 0xDF,
+    0x6D, 0xDA, 0x9E, 0xDB,
+    0x6B, 0xF1, 0x46, 0x8A,
+    0x17, 0xB9, 0x3F, 0xE5
+};
+
+uint8_t ban_ro_thu[16];
+
+aes_giai_ma_khoi(ban_ma_mau, k, ban_ro_thu);
+
+printf("Ban ro sau giai ma: ");
+
+for (int i = 0; i < 16; i++) {
+    printf("%02X", (unsigned int)ban_ro_thu[i]);
 }
 
 printf("\n");
