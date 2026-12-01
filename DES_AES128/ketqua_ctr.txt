@@ -1,0 +1,5 @@
+﻿Khoi 1, 16 byte: 34 AD 7A A0 D9 B8 CC 3F F7 FE 66 32 77 8B 82 B0 
+Khoi 2, 16 byte: 8D 06 8C A2 42 1A 8D D2 2B C6 25 01 19 9E 9D C1 
+Khoi 3, 16 byte: F8 55 C9 42 DC 39 8D D4 E5 A5 FF 6A 47 FA 3B 96 
+Khoi 4, 3 byte: 86 C5 82 
+Da luu banma_ctr.bin
